@@ -10,7 +10,9 @@
       "import": "./dist/index.js"
     }
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "engines": {
     "node": "22.x",
     "pnpm": ">=10 <11"
@@ -21,14 +23,9 @@
     "test": "vitest run",
     "test:watch": "vitest"
   },
-  "pnpm": {
-    "overrides": {
-      "tinypool": "2.1.2"
-    }
-  },
   "devDependencies": {
     "@types/node": "^22.0.0",
     "typescript": "^5.7.0",
-    "vitest": "^3.2.6"
+    "vitest": "^4.1.11"
   }
 }
